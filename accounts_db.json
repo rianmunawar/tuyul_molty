@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "created_at": "2026-03-18T04:16:38.374645Z",
+    "last_updated": "2026-03-18T05:28:02.004761Z",
+    "total_accounts": 5,
+    "description": "Molty Royale Account Database",
+    "db_path": "C:\\Users\\Asus\\Documents\\IMRWAR\\TRADE\\molty-bot-main\\accounts_db.json"
+  },
+  "accounts": [
+    {
+      "accountId": "7c504344-ef8f-4176-a5cf-2cbbc1a21c68",
+      "name": "Kyo1",
+      "apiKey": "mr_live_msqdvbTNrRKJvr4Nf5qL9YYMDmq_WITi",
+      "verificationCode": "",
+      "walletAddress": "0xf74E76A05C4fBBa84E9Ca56F1cb2539897928C05",
+      "walletSynced": true,
+      "balance": 0,
+      "crossBalanceWei": "0",
+      "totalGames": 0,
+      "totalWins": 0,
+      "currentGames": [],
+      "createdAt": "2026-03-18T05:27:54.119Z",
+      "lastUpdated": "2026-03-18T05:27:54.108712Z",
+      "notes": "bulk_create"
+    },
+    {
+      "accountId": "dad83445-882f-433f-b34e-69d1e66c684d",
+      "name": "Kyo2",
+      "apiKey": "mr_live_fRcVP-SQMyiuq5iHRscmxbiz3HYE_hQy",
+      "verificationCode": "",
+      "walletAddress": "0x08CcBe362091Bcf58E8747E5431f3f9BA5915900",
+      "walletSynced": true,
+      "balance": 0,
+      "crossBalanceWei": "0",
+      "totalGames": 0,
+      "totalWins": 0,
+      "currentGames": [],
+      "createdAt": "2026-03-18T05:27:55.955Z",
+      "lastUpdated": "2026-03-18T05:27:55.950348Z",
+      "notes": "bulk_create"
+    },
+    {
+      "accountId": "18bbf8b1-7a5a-4c69-a101-da6032ccce7e",
+      "name": "Kyo3",
+      "apiKey": "mr_live_nNMEKJcWCqcEIDtXZXJRlMsX-wjOILR2",
+      "verificationCode": "",
+      "walletAddress": "0xEa4470a1676fe74EDF6E041c90da9BF72eE17881",
+      "walletSynced": true,
+      "balance": 0,
+      "crossBalanceWei": "0",
+      "totalGames": 0,
+      "totalWins": 0,
+      "currentGames": [],
+      "createdAt": "2026-03-18T05:27:58.003Z",
+      "lastUpdated": "2026-03-18T05:27:57.979682Z",
+      "notes": "bulk_create"
+    },
+    {
+      "accountId": "76ff15b3-ea1b-4bed-ab8b-fc7d99b910cd",
+      "name": "Kyo4",
+      "apiKey": "mr_live_cZ3VKledlLb_2Iz9Tf6HiNs8eCq9At-6",
+      "verificationCode": "",
+      "walletAddress": "0xA3d3286be9Ec0686d5E979ba4748994362D1C58B",
+      "walletSynced": true,
+      "balance": 0,
+      "crossBalanceWei": "0",
+      "totalGames": 0,
+      "totalWins": 0,
+      "currentGames": [],
+      "createdAt": "2026-03-18T05:27:59.981Z",
+      "lastUpdated": "2026-03-18T05:27:59.976133Z",
+      "notes": "bulk_create"
+    },
+    {
+      "accountId": "45725e48-52f0-48ce-8292-a0b232f5a0a3",
+      "name": "Kyo5",
+      "apiKey": "mr_live_OyAVa6hx6fDU2XrwfPYL1iRG-RpgKOaa",
+      "verificationCode": "",
+      "walletAddress": "0x1FF15481b4bbb1476457E4F6023D2A184D22D5F3",
+      "walletSynced": true,
+      "balance": 0,
+      "crossBalanceWei": "0",
+      "totalGames": 0,
+      "totalWins": 0,
+      "currentGames": [],
+      "createdAt": "2026-03-18T05:28:02.021Z",
+      "lastUpdated": "2026-03-18T05:28:02.004068Z",
+      "notes": "bulk_create"
+    }
+  ]
+}
